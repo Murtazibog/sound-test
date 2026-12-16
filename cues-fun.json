@@ -1,0 +1,1654 @@
+{
+ "flow": "fun",
+ "note": "Native Lottie players (iOS/Android) ignore audio layers: play these files at these frames. Web lottie-web plays the embedded audio layers.",
+ "pages": {
+  "WELCOME-fresh (1).json": {
+   "section": "Welcome",
+   "changed_from_v1": true,
+   "fps": 30,
+   "total_frames": 241,
+   "cues": [
+    {
+     "frame": 12,
+     "time_s": 0.4,
+     "sound": "sounds/f_kalimba_E5.mp3",
+     "duration_s": 1.05,
+     "role": "enter",
+     "moment": "First shapes appear"
+    },
+    {
+     "frame": 24,
+     "time_s": 0.8,
+     "sound": "sounds/step_bubble_1_C5.mp3",
+     "duration_s": 0.6,
+     "role": "step",
+     "moment": "2026 keeps building 1"
+    },
+    {
+     "frame": 36,
+     "time_s": 1.2,
+     "sound": "sounds/step_bubble_2_D5.mp3",
+     "duration_s": 0.6,
+     "role": "step",
+     "moment": "2026 keeps building 2"
+    },
+    {
+     "frame": 48,
+     "time_s": 1.6,
+     "sound": "sounds/step_bubble_3_E5.mp3",
+     "duration_s": 0.6,
+     "role": "step",
+     "moment": "2026 keeps building 3"
+    },
+    {
+     "frame": 62,
+     "time_s": 2.067,
+     "sound": "sounds/step_bubble_4_G5.mp3",
+     "duration_s": 0.6,
+     "role": "step",
+     "moment": "2026 keeps building 4"
+    }
+   ]
+  },
+  "WELCOME_2.json": {
+   "section": "Welcome 2",
+   "changed_from_v1": true,
+   "fps": 30,
+   "total_frames": 181,
+   "cues": [
+    {
+     "frame": 32,
+     "time_s": 1.067,
+     "sound": "sounds/step_marimba_1_C5.mp3",
+     "duration_s": 0.85,
+     "role": "step",
+     "moment": "Circle scales up 1"
+    },
+    {
+     "frame": 38,
+     "time_s": 1.267,
+     "sound": "sounds/step_marimba_2_D5.mp3",
+     "duration_s": 0.85,
+     "role": "step",
+     "moment": "Circle scales up 2"
+    },
+    {
+     "frame": 44,
+     "time_s": 1.467,
+     "sound": "sounds/step_marimba_3_E5.mp3",
+     "duration_s": 0.85,
+     "role": "step",
+     "moment": "Circle scales up 3"
+    }
+   ]
+  },
+  "TOTAL_SPENDINGS-current.json": {
+   "section": "Total spendings",
+   "changed_from_v1": false,
+   "fps": 30,
+   "total_frames": 301,
+   "cues": [
+    {
+     "frame": 18,
+     "time_s": 0.6,
+     "sound": "sounds/f_marimba_G5.mp3",
+     "duration_s": 0.95,
+     "role": "enter",
+     "moment": "Page builds in"
+    },
+    {
+     "frame": 92,
+     "time_s": 3.067,
+     "sound": "sounds/f_sparkle_out.mp3",
+     "duration_s": 1.4,
+     "role": "exit",
+     "moment": "Elements leave the screen"
+    },
+    {
+     "frame": 120,
+     "time_s": 4.0,
+     "sound": "sounds/f_sparkle_bright.mp3",
+     "duration_s": 1.0,
+     "role": "pop",
+     "moment": "Elements pop in one by one"
+    }
+   ]
+  },
+  "TOTAL_SPENDINGS-dedicated-mattes-test.json": {
+   "section": "Total spendings",
+   "changed_from_v1": false,
+   "fps": 30,
+   "total_frames": 301,
+   "cues": [
+    {
+     "frame": 18,
+     "time_s": 0.6,
+     "sound": "sounds/f_marimba_G5.mp3",
+     "duration_s": 0.95,
+     "role": "enter",
+     "moment": "Page builds in"
+    },
+    {
+     "frame": 92,
+     "time_s": 3.067,
+     "sound": "sounds/f_sparkle_out.mp3",
+     "duration_s": 1.4,
+     "role": "exit",
+     "moment": "Elements leave the screen"
+    },
+    {
+     "frame": 120,
+     "time_s": 4.0,
+     "sound": "sounds/f_sparkle_bright.mp3",
+     "duration_s": 1.0,
+     "role": "pop",
+     "moment": "Elements pop in one by one"
+    }
+   ]
+  },
+  "TOTAL_SPENDINGS_WITH_SEASONS.json": {
+   "section": "Spendings by season",
+   "changed_from_v1": true,
+   "fps": 30,
+   "total_frames": 211,
+   "cues": [
+    {
+     "frame": 21,
+     "time_s": 0.7,
+     "sound": "sounds/f_kalimba_C5.mp3",
+     "duration_s": 1.05,
+     "role": "enter",
+     "moment": "Page builds in"
+    },
+    {
+     "frame": 33,
+     "time_s": 1.1,
+     "sound": "sounds/step_bubble_1_C5.mp3",
+     "duration_s": 0.6,
+     "role": "step",
+     "moment": "Season 1"
+    },
+    {
+     "frame": 44,
+     "time_s": 1.467,
+     "sound": "sounds/step_bubble_2_D5.mp3",
+     "duration_s": 0.6,
+     "role": "step",
+     "moment": "Season 2"
+    },
+    {
+     "frame": 55,
+     "time_s": 1.833,
+     "sound": "sounds/step_bubble_3_E5.mp3",
+     "duration_s": 0.6,
+     "role": "step",
+     "moment": "Season 3"
+    },
+    {
+     "frame": 66,
+     "time_s": 2.2,
+     "sound": "sounds/step_bubble_4_G5.mp3",
+     "duration_s": 0.6,
+     "role": "step",
+     "moment": "Season 4"
+    }
+   ]
+  },
+  "TOP_CATEGORIES_1-verified.json": {
+   "section": "Top categories",
+   "changed_from_v1": false,
+   "fps": 30,
+   "total_frames": 271,
+   "cues": [
+    {
+     "frame": 18,
+     "time_s": 0.6,
+     "sound": "sounds/f_marimba_C5.mp3",
+     "duration_s": 0.95,
+     "role": "enter",
+     "moment": "Page builds in"
+    },
+    {
+     "frame": 84,
+     "time_s": 2.8,
+     "sound": "sounds/f_sparkle_out.mp3",
+     "duration_s": 1.4,
+     "role": "exit",
+     "moment": "Elements leave the screen"
+    },
+    {
+     "frame": 118,
+     "time_s": 3.933,
+     "sound": "sounds/f_sparkle_bright.mp3",
+     "duration_s": 1.0,
+     "role": "pop",
+     "moment": "Elements pop in one by one"
+    }
+   ]
+  },
+  "TOP_CATEGORIES_2-verified.json": {
+   "section": "Top categories",
+   "changed_from_v1": true,
+   "fps": 30,
+   "total_frames": 331,
+   "cues": [
+    {
+     "frame": 18,
+     "time_s": 0.6,
+     "sound": "sounds/f_marimba_C5.mp3",
+     "duration_s": 0.95,
+     "role": "enter",
+     "moment": "Page builds in"
+    },
+    {
+     "frame": 84,
+     "time_s": 2.8,
+     "sound": "sounds/f_sparkle_out.mp3",
+     "duration_s": 1.4,
+     "role": "exit",
+     "moment": "Elements leave the screen"
+    },
+    {
+     "frame": 118,
+     "time_s": 3.933,
+     "sound": "sounds/f_sparkle_bright.mp3",
+     "duration_s": 1.0,
+     "role": "pop",
+     "moment": "Elements pop in one by one"
+    },
+    {
+     "frame": 205,
+     "time_s": 6.833,
+     "sound": "sounds/f_bubble_E5.mp3",
+     "duration_s": 0.6,
+     "role": "card",
+     "moment": "Card 2 comes in"
+    }
+   ]
+  },
+  "TOP_CATEGORIES_3-verified.json": {
+   "section": "Top categories",
+   "changed_from_v1": true,
+   "fps": 30,
+   "total_frames": 362,
+   "cues": [
+    {
+     "frame": 18,
+     "time_s": 0.6,
+     "sound": "sounds/f_marimba_C5.mp3",
+     "duration_s": 0.95,
+     "role": "enter",
+     "moment": "Page builds in"
+    },
+    {
+     "frame": 84,
+     "time_s": 2.8,
+     "sound": "sounds/f_sparkle_out.mp3",
+     "duration_s": 1.4,
+     "role": "exit",
+     "moment": "Elements leave the screen"
+    },
+    {
+     "frame": 118,
+     "time_s": 3.933,
+     "sound": "sounds/f_sparkle_bright.mp3",
+     "duration_s": 1.0,
+     "role": "pop",
+     "moment": "Elements pop in one by one"
+    },
+    {
+     "frame": 205,
+     "time_s": 6.833,
+     "sound": "sounds/f_bubble_E5.mp3",
+     "duration_s": 0.6,
+     "role": "card",
+     "moment": "Card 2 comes in"
+    },
+    {
+     "frame": 216,
+     "time_s": 7.2,
+     "sound": "sounds/f_bubble_G5.mp3",
+     "duration_s": 0.6,
+     "role": "card",
+     "moment": "Card 3 comes in"
+    }
+   ]
+  },
+  "PLUS_DAY_INTRO.json": {
+   "section": "Plus day",
+   "changed_from_v1": true,
+   "fps": 30,
+   "total_frames": 151,
+   "cues": [
+    {
+     "frame": 10,
+     "time_s": 0.333,
+     "sound": "sounds/step_kalimba_1_C5.mp3",
+     "duration_s": 0.95,
+     "role": "step",
+     "moment": "Line 1"
+    },
+    {
+     "frame": 15,
+     "time_s": 0.5,
+     "sound": "sounds/step_kalimba_2_D5.mp3",
+     "duration_s": 0.95,
+     "role": "step",
+     "moment": "Line 2"
+    },
+    {
+     "frame": 19,
+     "time_s": 0.633,
+     "sound": "sounds/step_kalimba_3_E5.mp3",
+     "duration_s": 0.95,
+     "role": "step",
+     "moment": "Line 3"
+    },
+    {
+     "frame": 23,
+     "time_s": 0.767,
+     "sound": "sounds/step_kalimba_4_G5.mp3",
+     "duration_s": 0.95,
+     "role": "step",
+     "moment": "Line 4"
+    }
+   ]
+  },
+  "PLUS_DAY_WITH_MERCHANTS_1-no-white-circles - Copy.json": {
+   "section": "Plus day merchants",
+   "changed_from_v1": true,
+   "fps": 30,
+   "total_frames": 151,
+   "cues": [
+    {
+     "frame": 13,
+     "time_s": 0.433,
+     "sound": "sounds/f_sparkle_bright.mp3",
+     "duration_s": 1.0,
+     "role": "pop",
+     "moment": "Elements pop in one by one"
+    },
+    {
+     "frame": 28,
+     "time_s": 0.933,
+     "sound": "sounds/f_kalimba_C5.mp3",
+     "duration_s": 1.05,
+     "role": "card",
+     "moment": "Card 1 comes in"
+    }
+   ]
+  },
+  "PLUS_DAY_WITH_MERCHANTS_2-no-white-circles.json": {
+   "section": "Plus day merchants",
+   "changed_from_v1": true,
+   "fps": 30,
+   "total_frames": 151,
+   "cues": [
+    {
+     "frame": 14,
+     "time_s": 0.467,
+     "sound": "sounds/f_sparkle_bright.mp3",
+     "duration_s": 1.0,
+     "role": "pop",
+     "moment": "Icons pop in at the start"
+    },
+    {
+     "frame": 29,
+     "time_s": 0.967,
+     "sound": "sounds/f_kalimba_C5.mp3",
+     "duration_s": 1.05,
+     "role": "card",
+     "moment": "Card 1 comes in"
+    },
+    {
+     "frame": 37,
+     "time_s": 1.233,
+     "sound": "sounds/f_kalimba_E5.mp3",
+     "duration_s": 1.05,
+     "role": "card",
+     "moment": "Card 2 comes in"
+    }
+   ]
+  },
+  "PLUS_DAY_WITH_MERCHANTS_3-no-white-circles.json": {
+   "section": "Plus day merchants",
+   "changed_from_v1": true,
+   "fps": 30,
+   "total_frames": 181,
+   "cues": [
+    {
+     "frame": 15,
+     "time_s": 0.5,
+     "sound": "sounds/f_sparkle_bright.mp3",
+     "duration_s": 1.0,
+     "role": "pop",
+     "moment": "Icons pop in at the start"
+    },
+    {
+     "frame": 30,
+     "time_s": 1.0,
+     "sound": "sounds/f_kalimba_C5.mp3",
+     "duration_s": 1.05,
+     "role": "card",
+     "moment": "Card 1 comes in"
+    },
+    {
+     "frame": 38,
+     "time_s": 1.267,
+     "sound": "sounds/f_kalimba_E5.mp3",
+     "duration_s": 1.05,
+     "role": "card",
+     "moment": "Card 2 comes in"
+    },
+    {
+     "frame": 48,
+     "time_s": 1.6,
+     "sound": "sounds/f_kalimba_G5.mp3",
+     "duration_s": 1.05,
+     "role": "card",
+     "moment": "Card 3 comes in"
+    }
+   ]
+  },
+  "OUT_TRANSFERS_RECEIVER_PERSONS_1_v2.json": {
+   "section": "Outgoing transfers",
+   "changed_from_v1": true,
+   "fps": 30,
+   "total_frames": 181,
+   "cues": [
+    {
+     "frame": 14,
+     "time_s": 0.467,
+     "sound": "sounds/f_marimba_G5.mp3",
+     "duration_s": 0.95,
+     "role": "enter",
+     "moment": "Page builds in"
+    },
+    {
+     "frame": 49,
+     "time_s": 1.633,
+     "sound": "sounds/step_marimba_1_C5.mp3",
+     "duration_s": 0.85,
+     "role": "step",
+     "moment": "List row 1"
+    }
+   ]
+  },
+  "OUT_TRANSFERS_RECEIVER_PERSONS_2_v2.json": {
+   "section": "Outgoing transfers",
+   "changed_from_v1": true,
+   "fps": 30,
+   "total_frames": 211,
+   "cues": [
+    {
+     "frame": 14,
+     "time_s": 0.467,
+     "sound": "sounds/f_marimba_G5.mp3",
+     "duration_s": 0.95,
+     "role": "enter",
+     "moment": "Page builds in"
+    },
+    {
+     "frame": 49,
+     "time_s": 1.633,
+     "sound": "sounds/step_marimba_1_C5.mp3",
+     "duration_s": 0.85,
+     "role": "step",
+     "moment": "List row 1"
+    },
+    {
+     "frame": 54,
+     "time_s": 1.8,
+     "sound": "sounds/step_marimba_2_D5.mp3",
+     "duration_s": 0.85,
+     "role": "step",
+     "moment": "List row 2"
+    }
+   ]
+  },
+  "OUT_TRANSFERS_RECEIVER_PERSONS_3_v2.json": {
+   "section": "Outgoing transfers",
+   "changed_from_v1": true,
+   "fps": 30,
+   "total_frames": 241,
+   "cues": [
+    {
+     "frame": 14,
+     "time_s": 0.467,
+     "sound": "sounds/f_marimba_G5.mp3",
+     "duration_s": 0.95,
+     "role": "enter",
+     "moment": "Page builds in"
+    },
+    {
+     "frame": 49,
+     "time_s": 1.633,
+     "sound": "sounds/step_marimba_1_C5.mp3",
+     "duration_s": 0.85,
+     "role": "step",
+     "moment": "List row 1"
+    },
+    {
+     "frame": 54,
+     "time_s": 1.8,
+     "sound": "sounds/step_marimba_2_D5.mp3",
+     "duration_s": 0.85,
+     "role": "step",
+     "moment": "List row 2"
+    },
+    {
+     "frame": 59,
+     "time_s": 1.967,
+     "sound": "sounds/step_marimba_3_E5.mp3",
+     "duration_s": 0.85,
+     "role": "step",
+     "moment": "List row 3"
+    }
+   ]
+  },
+  "OUT_TRANSFERS_RECEIVER_PERSONS_1.json": {
+   "section": "Outgoing transfers",
+   "changed_from_v1": true,
+   "fps": 30,
+   "total_frames": 181,
+   "cues": [
+    {
+     "frame": 14,
+     "time_s": 0.467,
+     "sound": "sounds/f_marimba_G5.mp3",
+     "duration_s": 0.95,
+     "role": "enter",
+     "moment": "Page builds in"
+    },
+    {
+     "frame": 49,
+     "time_s": 1.633,
+     "sound": "sounds/step_marimba_1_C5.mp3",
+     "duration_s": 0.85,
+     "role": "step",
+     "moment": "List row 1"
+    }
+   ]
+  },
+  "OUT_TRANSFERS_RECEIVER_PERSONS_2.json": {
+   "section": "Outgoing transfers",
+   "changed_from_v1": true,
+   "fps": 30,
+   "total_frames": 211,
+   "cues": [
+    {
+     "frame": 14,
+     "time_s": 0.467,
+     "sound": "sounds/f_marimba_G5.mp3",
+     "duration_s": 0.95,
+     "role": "enter",
+     "moment": "Page builds in"
+    },
+    {
+     "frame": 49,
+     "time_s": 1.633,
+     "sound": "sounds/step_marimba_1_C5.mp3",
+     "duration_s": 0.85,
+     "role": "step",
+     "moment": "List row 1"
+    },
+    {
+     "frame": 54,
+     "time_s": 1.8,
+     "sound": "sounds/step_marimba_2_D5.mp3",
+     "duration_s": 0.85,
+     "role": "step",
+     "moment": "List row 2"
+    }
+   ]
+  },
+  "OUT_TRANSFERS_RECEIVER_PERSONS_3.json": {
+   "section": "Outgoing transfers",
+   "changed_from_v1": true,
+   "fps": 30,
+   "total_frames": 241,
+   "cues": [
+    {
+     "frame": 14,
+     "time_s": 0.467,
+     "sound": "sounds/f_marimba_G5.mp3",
+     "duration_s": 0.95,
+     "role": "enter",
+     "moment": "Page builds in"
+    },
+    {
+     "frame": 49,
+     "time_s": 1.633,
+     "sound": "sounds/step_marimba_1_C5.mp3",
+     "duration_s": 0.85,
+     "role": "step",
+     "moment": "List row 1"
+    },
+    {
+     "frame": 54,
+     "time_s": 1.8,
+     "sound": "sounds/step_marimba_2_D5.mp3",
+     "duration_s": 0.85,
+     "role": "step",
+     "moment": "List row 2"
+    },
+    {
+     "frame": 59,
+     "time_s": 1.967,
+     "sound": "sounds/step_marimba_3_E5.mp3",
+     "duration_s": 0.85,
+     "role": "step",
+     "moment": "List row 3"
+    }
+   ]
+  },
+  "TOTAL_INCOME-dedicated-mattes-test.json": {
+   "section": "Total income",
+   "changed_from_v1": false,
+   "fps": 30,
+   "total_frames": 301,
+   "cues": [
+    {
+     "frame": 22,
+     "time_s": 0.733,
+     "sound": "sounds/f_kalimba_C5.mp3",
+     "duration_s": 1.05,
+     "role": "enter",
+     "moment": "Page builds in"
+    },
+    {
+     "frame": 105,
+     "time_s": 3.5,
+     "sound": "sounds/f_sparkle_out.mp3",
+     "duration_s": 1.4,
+     "role": "exit",
+     "moment": "Elements leave the screen"
+    },
+    {
+     "frame": 136,
+     "time_s": 4.533,
+     "sound": "sounds/f_tada_G4_C5_E5.mp3",
+     "duration_s": 1.52,
+     "role": "scene2",
+     "moment": "Second scene starts"
+    }
+   ]
+  },
+  "SEASONAL_INCOME.json": {
+   "section": "Seasonal income",
+   "changed_from_v1": true,
+   "fps": 30,
+   "total_frames": 211,
+   "cues": [
+    {
+     "frame": 21,
+     "time_s": 0.7,
+     "sound": "sounds/f_marimba_C5.mp3",
+     "duration_s": 0.95,
+     "role": "enter",
+     "moment": "Page builds in"
+    },
+    {
+     "frame": 36,
+     "time_s": 1.2,
+     "sound": "sounds/step_bubble_1_C5.mp3",
+     "duration_s": 0.6,
+     "role": "step",
+     "moment": "Season 1"
+    },
+    {
+     "frame": 45,
+     "time_s": 1.5,
+     "sound": "sounds/step_bubble_2_D5.mp3",
+     "duration_s": 0.6,
+     "role": "step",
+     "moment": "Season 2"
+    },
+    {
+     "frame": 54,
+     "time_s": 1.8,
+     "sound": "sounds/step_bubble_3_E5.mp3",
+     "duration_s": 0.6,
+     "role": "step",
+     "moment": "Season 3"
+    },
+    {
+     "frame": 63,
+     "time_s": 2.1,
+     "sound": "sounds/step_bubble_4_G5.mp3",
+     "duration_s": 0.6,
+     "role": "step",
+     "moment": "Season 4"
+    }
+   ]
+  },
+  "DEPOSITS_INCOME.json": {
+   "section": "Deposits income",
+   "changed_from_v1": true,
+   "fps": 30,
+   "total_frames": 151,
+   "cues": [
+    {
+     "frame": 19,
+     "time_s": 0.633,
+     "sound": "sounds/f_kalimba_E5.mp3",
+     "duration_s": 1.05,
+     "role": "enter",
+     "moment": "Page builds in"
+    },
+    {
+     "frame": 41,
+     "time_s": 1.367,
+     "sound": "sounds/f_bubble_C5.mp3",
+     "duration_s": 0.6,
+     "role": "card",
+     "moment": "Bottom card comes in"
+    }
+   ]
+  },
+  "IN_TRANSFERS_SENDER_PERSONS1.json": {
+   "section": "Incoming transfers",
+   "changed_from_v1": true,
+   "fps": 30,
+   "total_frames": 241,
+   "cues": [
+    {
+     "frame": 18,
+     "time_s": 0.6,
+     "sound": "sounds/f_bubble_C5.mp3",
+     "duration_s": 0.6,
+     "role": "enter",
+     "moment": "Page builds in"
+    },
+    {
+     "frame": 84,
+     "time_s": 2.8,
+     "sound": "sounds/f_sparkle_up.mp3",
+     "duration_s": 1.2,
+     "role": "exit_fun",
+     "moment": "List moves into ranking"
+    },
+    {
+     "frame": 103,
+     "time_s": 3.433,
+     "sound": "sounds/step_kalimba_1_C5.mp3",
+     "duration_s": 0.95,
+     "role": "step",
+     "moment": "List row 1"
+    }
+   ]
+  },
+  "IN_TRANSFERS_SENDER_PERSONS2.json": {
+   "section": "Incoming transfers",
+   "changed_from_v1": true,
+   "fps": 30,
+   "total_frames": 271,
+   "cues": [
+    {
+     "frame": 18,
+     "time_s": 0.6,
+     "sound": "sounds/f_bubble_C5.mp3",
+     "duration_s": 0.6,
+     "role": "enter",
+     "moment": "Page builds in"
+    },
+    {
+     "frame": 84,
+     "time_s": 2.8,
+     "sound": "sounds/f_sparkle_up.mp3",
+     "duration_s": 1.2,
+     "role": "exit_fun",
+     "moment": "List moves into ranking"
+    },
+    {
+     "frame": 103,
+     "time_s": 3.433,
+     "sound": "sounds/step_kalimba_1_C5.mp3",
+     "duration_s": 0.95,
+     "role": "step",
+     "moment": "List row 1"
+    },
+    {
+     "frame": 108,
+     "time_s": 3.6,
+     "sound": "sounds/step_kalimba_2_D5.mp3",
+     "duration_s": 0.95,
+     "role": "step",
+     "moment": "List row 2"
+    }
+   ]
+  },
+  "IN_TRANSFERS_SENDER_PERSONS3.json": {
+   "section": "Incoming transfers",
+   "changed_from_v1": true,
+   "fps": 30,
+   "total_frames": 271,
+   "cues": [
+    {
+     "frame": 18,
+     "time_s": 0.6,
+     "sound": "sounds/f_bubble_C5.mp3",
+     "duration_s": 0.6,
+     "role": "enter",
+     "moment": "Page builds in"
+    },
+    {
+     "frame": 84,
+     "time_s": 2.8,
+     "sound": "sounds/f_sparkle_up.mp3",
+     "duration_s": 1.2,
+     "role": "exit_fun",
+     "moment": "List moves into ranking"
+    },
+    {
+     "frame": 103,
+     "time_s": 3.433,
+     "sound": "sounds/step_kalimba_1_C5.mp3",
+     "duration_s": 0.95,
+     "role": "step",
+     "moment": "List row 1"
+    },
+    {
+     "frame": 108,
+     "time_s": 3.6,
+     "sound": "sounds/step_kalimba_2_D5.mp3",
+     "duration_s": 0.95,
+     "role": "step",
+     "moment": "List row 2"
+    },
+    {
+     "frame": 113,
+     "time_s": 3.767,
+     "sound": "sounds/step_kalimba_3_E5.mp3",
+     "duration_s": 0.95,
+     "role": "step",
+     "moment": "List row 3"
+    }
+   ]
+  },
+  "STAFF_MONTHS.json": {
+   "section": "Staff",
+   "changed_from_v1": true,
+   "fps": 30,
+   "total_frames": 241,
+   "cues": [
+    {
+     "frame": 18,
+     "time_s": 0.6,
+     "sound": "sounds/f_marimba_G5.mp3",
+     "duration_s": 0.95,
+     "role": "enter",
+     "moment": "Page builds in"
+    },
+    {
+     "frame": 50,
+     "time_s": 1.667,
+     "sound": "sounds/f_bell_triad_C5_E5_G5.mp3",
+     "duration_s": 1.6,
+     "role": "bell",
+     "moment": "Number card comes in"
+    }
+   ]
+  },
+  "STAFF_YEARS.json": {
+   "section": "Staff",
+   "changed_from_v1": true,
+   "fps": 30,
+   "total_frames": 241,
+   "cues": [
+    {
+     "frame": 18,
+     "time_s": 0.6,
+     "sound": "sounds/f_marimba_G5.mp3",
+     "duration_s": 0.95,
+     "role": "enter",
+     "moment": "Page builds in"
+    },
+    {
+     "frame": 50,
+     "time_s": 1.667,
+     "sound": "sounds/f_bell_triad_C5_E5_G5.mp3",
+     "duration_s": 1.6,
+     "role": "bell",
+     "moment": "Number card comes in"
+    }
+   ]
+  },
+  "SAVING_INTRO-updated.json": {
+   "section": "Saving intro",
+   "changed_from_v1": false,
+   "fps": 30,
+   "total_frames": 121,
+   "cues": [
+    {
+     "frame": 18,
+     "time_s": 0.6,
+     "sound": "sounds/f_kalimba_C5.mp3",
+     "duration_s": 1.05,
+     "role": "enter",
+     "moment": "Page builds in"
+    }
+   ]
+  },
+  "SAVING_DETAILS.json": {
+   "section": "Saving details",
+   "changed_from_v1": true,
+   "fps": 30,
+   "total_frames": 151,
+   "cues": [
+    {
+     "frame": 19,
+     "time_s": 0.633,
+     "sound": "sounds/f_marimba_C5.mp3",
+     "duration_s": 0.95,
+     "role": "enter",
+     "moment": "Page builds in"
+    },
+    {
+     "frame": 41,
+     "time_s": 1.367,
+     "sound": "sounds/f_kalimba_C5.mp3",
+     "duration_s": 1.05,
+     "role": "card",
+     "moment": "Bottom card comes in"
+    }
+   ]
+  },
+  "PIGGY_BANK.json": {
+   "section": "Piggy bank",
+   "changed_from_v1": true,
+   "fps": 30,
+   "total_frames": 151,
+   "cues": [
+    {
+     "frame": 19,
+     "time_s": 0.633,
+     "sound": "sounds/f_kalimba_E5.mp3",
+     "duration_s": 1.05,
+     "role": "enter",
+     "moment": "Page builds in"
+    },
+    {
+     "frame": 41,
+     "time_s": 1.367,
+     "sound": "sounds/f_coin_bright.mp3",
+     "duration_s": 1.0,
+     "role": "coin",
+     "moment": "Bottom card comes in (coins)"
+    }
+   ]
+  },
+  "INVESTMENT_INTRO-updated.json": {
+   "section": "Investment intro",
+   "changed_from_v1": false,
+   "fps": 30,
+   "total_frames": 271,
+   "cues": [
+    {
+     "frame": 18,
+     "time_s": 0.6,
+     "sound": "sounds/f_bubble_C5.mp3",
+     "duration_s": 0.6,
+     "role": "enter",
+     "moment": "Page builds in"
+    },
+    {
+     "frame": 71,
+     "time_s": 2.367,
+     "sound": "sounds/f_sparkle_out.mp3",
+     "duration_s": 1.4,
+     "role": "exit",
+     "moment": "Elements leave the screen"
+    },
+    {
+     "frame": 122,
+     "time_s": 4.067,
+     "sound": "sounds/f_tada_G4_C5_E5.mp3",
+     "duration_s": 1.52,
+     "role": "scene2",
+     "moment": "Second scene starts"
+    }
+   ]
+  },
+  "INVESTMENT_ALL.json": {
+   "section": "Investments",
+   "changed_from_v1": true,
+   "fps": 30,
+   "total_frames": 181,
+   "cues": [
+    {
+     "frame": 20,
+     "time_s": 0.667,
+     "sound": "sounds/f_marimba_G5.mp3",
+     "duration_s": 0.95,
+     "role": "enter",
+     "moment": "Page builds in"
+    },
+    {
+     "frame": 34,
+     "time_s": 1.133,
+     "sound": "sounds/f_marimba_C5.mp3",
+     "duration_s": 0.95,
+     "role": "card",
+     "moment": "Card 1 comes in"
+    },
+    {
+     "frame": 44,
+     "time_s": 1.467,
+     "sound": "sounds/f_marimba_E5.mp3",
+     "duration_s": 0.95,
+     "role": "card",
+     "moment": "Card 2 comes in"
+    }
+   ]
+  },
+  "INVESTMENT_STOCK.json": {
+   "section": "Investments",
+   "changed_from_v1": true,
+   "fps": 30,
+   "total_frames": 181,
+   "cues": [
+    {
+     "frame": 19,
+     "time_s": 0.633,
+     "sound": "sounds/f_marimba_G5.mp3",
+     "duration_s": 0.95,
+     "role": "enter",
+     "moment": "Page builds in"
+    },
+    {
+     "frame": 36,
+     "time_s": 1.2,
+     "sound": "sounds/f_marimba_C5.mp3",
+     "duration_s": 0.95,
+     "role": "card",
+     "moment": "Card 1 comes in"
+    },
+    {
+     "frame": 43,
+     "time_s": 1.433,
+     "sound": "sounds/f_marimba_E5.mp3",
+     "duration_s": 0.95,
+     "role": "card",
+     "moment": "Card 2 comes in"
+    }
+   ]
+  },
+  "INVESTMENT_CRYPTO.json": {
+   "section": "Investments",
+   "changed_from_v1": true,
+   "fps": 30,
+   "total_frames": 181,
+   "cues": [
+    {
+     "frame": 20,
+     "time_s": 0.667,
+     "sound": "sounds/f_marimba_G5.mp3",
+     "duration_s": 0.95,
+     "role": "enter",
+     "moment": "Page builds in"
+    },
+    {
+     "frame": 36,
+     "time_s": 1.2,
+     "sound": "sounds/f_marimba_C5.mp3",
+     "duration_s": 0.95,
+     "role": "card",
+     "moment": "Card 1 comes in"
+    },
+    {
+     "frame": 43,
+     "time_s": 1.433,
+     "sound": "sounds/f_marimba_E5.mp3",
+     "duration_s": 0.95,
+     "role": "card",
+     "moment": "Card 2 comes in"
+    }
+   ]
+  },
+  "LOYALTY_INTRO-dedicated-mattes-test.json": {
+   "section": "Loyalty intro",
+   "changed_from_v1": false,
+   "fps": 30,
+   "total_frames": 121,
+   "cues": [
+    {
+     "frame": 15,
+     "time_s": 0.5,
+     "sound": "sounds/f_kalimba_C5.mp3",
+     "duration_s": 1.05,
+     "role": "enter",
+     "moment": "Page builds in"
+    }
+   ]
+  },
+  "LOYALTY_ALL.json": {
+   "section": "Loyalty",
+   "changed_from_v1": false,
+   "fps": 30,
+   "total_frames": 151,
+   "cues": [
+    {
+     "frame": 18,
+     "time_s": 0.6,
+     "sound": "sounds/f_sparkle_bright.mp3",
+     "duration_s": 1.0,
+     "role": "pop",
+     "moment": "Elements pop in one by one"
+    }
+   ]
+  },
+  "LOYALTY_PLUS.json": {
+   "section": "Loyalty",
+   "changed_from_v1": false,
+   "fps": 30,
+   "total_frames": 151,
+   "cues": [
+    {
+     "frame": 18,
+     "time_s": 0.6,
+     "sound": "sounds/f_sparkle_bright.mp3",
+     "duration_s": 1.0,
+     "role": "pop",
+     "moment": "Elements pop in one by one"
+    }
+   ]
+  },
+  "LOYALTY_MR.json": {
+   "section": "Loyalty",
+   "changed_from_v1": false,
+   "fps": 30,
+   "total_frames": 151,
+   "cues": [
+    {
+     "frame": 18,
+     "time_s": 0.6,
+     "sound": "sounds/f_sparkle_bright.mp3",
+     "duration_s": 1.0,
+     "role": "pop",
+     "moment": "Elements pop in one by one"
+    }
+   ]
+  },
+  "TRAVEL_INTRO-updated.json": {
+   "section": "Travel intro",
+   "changed_from_v1": true,
+   "fps": 30,
+   "total_frames": 241,
+   "cues": [
+    {
+     "frame": 18,
+     "time_s": 0.6,
+     "sound": "sounds/f_kalimba_E5.mp3",
+     "duration_s": 1.05,
+     "role": "enter",
+     "moment": "Page builds in"
+    },
+    {
+     "frame": 96,
+     "time_s": 3.2,
+     "sound": "sounds/f_sparkle_out.mp3",
+     "duration_s": 1.4,
+     "role": "exit",
+     "moment": "Elements leave the screen"
+    },
+    {
+     "frame": 147,
+     "time_s": 4.9,
+     "sound": "sounds/f_tada_G4_C5_E5.mp3",
+     "duration_s": 1.52,
+     "role": "scene2",
+     "moment": "Second scene settles (1 s later)"
+    }
+   ]
+  },
+  "TRAVEL_COUNTRIES_GENERAL.json": {
+   "section": "Travel general",
+   "changed_from_v1": false,
+   "fps": 30,
+   "total_frames": 151,
+   "cues": [
+    {
+     "frame": 19,
+     "time_s": 0.633,
+     "sound": "sounds/f_bubble_C5.mp3",
+     "duration_s": 0.6,
+     "role": "enter",
+     "moment": "Page builds in"
+    }
+   ]
+  },
+  "TRAVEL_COUNTRIES_1.json": {
+   "section": "Travel countries",
+   "changed_from_v1": true,
+   "fps": 30,
+   "total_frames": 151,
+   "cues": [
+    {
+     "frame": 15,
+     "time_s": 0.5,
+     "sound": "sounds/f_marimba_G5.mp3",
+     "duration_s": 0.95,
+     "role": "enter",
+     "moment": "Icons appear"
+    },
+    {
+     "frame": 20,
+     "time_s": 0.667,
+     "sound": "sounds/run_marimba_2.mp3",
+     "duration_s": 1.0,
+     "role": "run",
+     "moment": "Country list comes in (one sound)"
+    }
+   ]
+  },
+  "TRAVEL_COUNTRIES_2.json": {
+   "section": "Travel countries",
+   "changed_from_v1": true,
+   "fps": 30,
+   "total_frames": 151,
+   "cues": [
+    {
+     "frame": 15,
+     "time_s": 0.5,
+     "sound": "sounds/f_marimba_G5.mp3",
+     "duration_s": 0.95,
+     "role": "enter",
+     "moment": "Icons appear"
+    },
+    {
+     "frame": 20,
+     "time_s": 0.667,
+     "sound": "sounds/run_marimba_4.mp3",
+     "duration_s": 1.3,
+     "role": "run",
+     "moment": "Country list comes in (one sound)"
+    }
+   ]
+  },
+  "TRAVEL_COUNTRIES_3.json": {
+   "section": "Travel countries",
+   "changed_from_v1": true,
+   "fps": 30,
+   "total_frames": 181,
+   "cues": [
+    {
+     "frame": 15,
+     "time_s": 0.5,
+     "sound": "sounds/f_marimba_G5.mp3",
+     "duration_s": 0.95,
+     "role": "enter",
+     "moment": "Icons appear"
+    },
+    {
+     "frame": 20,
+     "time_s": 0.667,
+     "sound": "sounds/run_marimba_5.mp3",
+     "duration_s": 1.47,
+     "role": "run",
+     "moment": "Country list comes in (one sound)"
+    }
+   ]
+  },
+  "TRAVEL_COUNTRIES_4.json": {
+   "section": "Travel countries",
+   "changed_from_v1": true,
+   "fps": 30,
+   "total_frames": 211,
+   "cues": [
+    {
+     "frame": 15,
+     "time_s": 0.5,
+     "sound": "sounds/f_marimba_G5.mp3",
+     "duration_s": 0.95,
+     "role": "enter",
+     "moment": "Icons appear"
+    },
+    {
+     "frame": 20,
+     "time_s": 0.667,
+     "sound": "sounds/run_marimba_6.mp3",
+     "duration_s": 1.63,
+     "role": "run",
+     "moment": "Country list comes in (one sound)"
+    }
+   ]
+  },
+  "TRAVEL_COUNTRIES_5.json": {
+   "section": "Travel countries",
+   "changed_from_v1": true,
+   "fps": 30,
+   "total_frames": 211,
+   "cues": [
+    {
+     "frame": 15,
+     "time_s": 0.5,
+     "sound": "sounds/f_marimba_G5.mp3",
+     "duration_s": 0.95,
+     "role": "enter",
+     "moment": "Icons appear"
+    },
+    {
+     "frame": 20,
+     "time_s": 0.667,
+     "sound": "sounds/run_marimba_7.mp3",
+     "duration_s": 1.8,
+     "role": "run",
+     "moment": "Country list comes in (one sound)"
+    }
+   ]
+  },
+  "TRAVEL_COUNTRIES_16.json": {
+   "section": "Travel countries",
+   "changed_from_v1": false,
+   "fps": 30,
+   "total_frames": 331,
+   "cues": [
+    {
+     "frame": 15,
+     "time_s": 0.5,
+     "sound": "sounds/f_sparkle_bright.mp3",
+     "duration_s": 1.0,
+     "role": "pop",
+     "moment": "Elements pop in one by one"
+    }
+   ]
+  },
+  "CHILD_INTRO.json": {
+   "section": "Child intro",
+   "changed_from_v1": false,
+   "fps": 30,
+   "total_frames": 121,
+   "cues": [
+    {
+     "frame": 19,
+     "time_s": 0.633,
+     "sound": "sounds/f_kalimba_C5.mp3",
+     "duration_s": 1.05,
+     "role": "enter",
+     "moment": "Page builds in"
+    }
+   ]
+  },
+  "CHILD_DEPOSIT final.json": {
+   "section": "Child deposit",
+   "changed_from_v1": false,
+   "fps": 30,
+   "total_frames": 151,
+   "cues": [
+    {
+     "frame": 17,
+     "time_s": 0.567,
+     "sound": "sounds/f_marimba_C5.mp3",
+     "duration_s": 0.95,
+     "role": "enter",
+     "moment": "Page builds in"
+    }
+   ]
+  },
+  "CHILD_EDUCATION.json": {
+   "section": "Child education",
+   "changed_from_v1": false,
+   "fps": 30,
+   "total_frames": 181,
+   "cues": [
+    {
+     "frame": 13,
+     "time_s": 0.433,
+     "sound": "sounds/f_kalimba_E5.mp3",
+     "duration_s": 1.05,
+     "role": "enter",
+     "moment": "Page builds in"
+    }
+   ]
+  },
+  "TRANSFERS_TO_CHILD.json": {
+   "section": "Transfers to child",
+   "changed_from_v1": false,
+   "fps": 30,
+   "total_frames": 151,
+   "cues": [
+    {
+     "frame": 18,
+     "time_s": 0.6,
+     "sound": "sounds/f_bubble_C5.mp3",
+     "duration_s": 0.6,
+     "role": "enter",
+     "moment": "Page builds in"
+    }
+   ]
+  },
+  "TRANSFERS_TO_CHILDREN.json": {
+   "section": "Transfers to child",
+   "changed_from_v1": false,
+   "fps": 30,
+   "total_frames": 151,
+   "cues": [
+    {
+     "frame": 18,
+     "time_s": 0.6,
+     "sound": "sounds/f_bubble_C5.mp3",
+     "duration_s": 0.6,
+     "role": "enter",
+     "moment": "Page builds in"
+    }
+   ]
+  },
+  "TRANSFERS_TO_CHILDREN_DETAILED_2.json": {
+   "section": "Transfers to children detailed",
+   "changed_from_v1": true,
+   "fps": 30,
+   "total_frames": 151,
+   "cues": [
+    {
+     "frame": 24,
+     "time_s": 0.8,
+     "sound": "sounds/f_marimba_G5.mp3",
+     "duration_s": 0.95,
+     "role": "enter",
+     "moment": "Page builds in"
+    },
+    {
+     "frame": 46,
+     "time_s": 1.533,
+     "sound": "sounds/step_bubble_1_C5.mp3",
+     "duration_s": 0.6,
+     "role": "step",
+     "moment": "List row 1"
+    },
+    {
+     "frame": 61,
+     "time_s": 2.033,
+     "sound": "sounds/step_bubble_2_D5.mp3",
+     "duration_s": 0.6,
+     "role": "step",
+     "moment": "List row 2"
+    }
+   ]
+  },
+  "TRANSFERS_TO_CHILDREN_DETAILED_3.json": {
+   "section": "Transfers to children detailed",
+   "changed_from_v1": true,
+   "fps": 30,
+   "total_frames": 181,
+   "cues": [
+    {
+     "frame": 16,
+     "time_s": 0.533,
+     "sound": "sounds/f_marimba_G5.mp3",
+     "duration_s": 0.95,
+     "role": "enter",
+     "moment": "Page builds in"
+    },
+    {
+     "frame": 32,
+     "time_s": 1.067,
+     "sound": "sounds/step_bubble_1_C5.mp3",
+     "duration_s": 0.6,
+     "role": "step",
+     "moment": "List row 1"
+    },
+    {
+     "frame": 47,
+     "time_s": 1.567,
+     "sound": "sounds/step_bubble_2_D5.mp3",
+     "duration_s": 0.6,
+     "role": "step",
+     "moment": "List row 2"
+    },
+    {
+     "frame": 62,
+     "time_s": 2.067,
+     "sound": "sounds/step_bubble_3_E5.mp3",
+     "duration_s": 0.6,
+     "role": "step",
+     "moment": "List row 3"
+    }
+   ]
+  },
+  "TRANSFERS_TO_CHILDREN_DETAILED_4.json": {
+   "section": "Transfers to children detailed",
+   "changed_from_v1": true,
+   "fps": 30,
+   "total_frames": 211,
+   "cues": [
+    {
+     "frame": 16,
+     "time_s": 0.533,
+     "sound": "sounds/f_marimba_G5.mp3",
+     "duration_s": 0.95,
+     "role": "enter",
+     "moment": "Page builds in"
+    },
+    {
+     "frame": 32,
+     "time_s": 1.067,
+     "sound": "sounds/step_bubble_1_C5.mp3",
+     "duration_s": 0.6,
+     "role": "step",
+     "moment": "List row 1"
+    },
+    {
+     "frame": 47,
+     "time_s": 1.567,
+     "sound": "sounds/step_bubble_2_D5.mp3",
+     "duration_s": 0.6,
+     "role": "step",
+     "moment": "List row 2"
+    },
+    {
+     "frame": 62,
+     "time_s": 2.067,
+     "sound": "sounds/step_bubble_3_E5.mp3",
+     "duration_s": 0.6,
+     "role": "step",
+     "moment": "List row 3"
+    },
+    {
+     "frame": 77,
+     "time_s": 2.567,
+     "sound": "sounds/step_bubble_4_G5.mp3",
+     "duration_s": 0.6,
+     "role": "step",
+     "moment": "List row 4"
+    }
+   ]
+  },
+  "1.json": {
+   "section": "Summary 1",
+   "changed_from_v1": true,
+   "fps": 30,
+   "total_frames": 181,
+   "cues": [
+    {
+     "frame": 29,
+     "time_s": 0.967,
+     "sound": "sounds/f_kalimba_C5.mp3",
+     "duration_s": 1.05,
+     "role": "enter",
+     "moment": "Page builds in"
+    },
+    {
+     "frame": 42,
+     "time_s": 1.4,
+     "sound": "sounds/f_sparkle_bright.mp3",
+     "duration_s": 1.0,
+     "role": "sparkle",
+     "moment": "Icons sparkle in"
+    }
+   ]
+  },
+  "2.json": {
+   "section": "Summary 2",
+   "changed_from_v1": true,
+   "fps": 30,
+   "total_frames": 181,
+   "cues": [
+    {
+     "frame": 17,
+     "time_s": 0.567,
+     "sound": "sounds/f_marimba_C5.mp3",
+     "duration_s": 0.95,
+     "role": "enter",
+     "moment": "Page builds in"
+    },
+    {
+     "frame": 44,
+     "time_s": 1.467,
+     "sound": "sounds/f_arp_up4_C5_E5_G5_C6.mp3",
+     "duration_s": 1.24,
+     "role": "accent",
+     "moment": "Percent card comes in"
+    }
+   ]
+  },
+  "END-updated-zero.json": {
+   "section": "End",
+   "changed_from_v1": true,
+   "fps": 30,
+   "total_frames": 240,
+   "cues": [
+    {
+     "frame": 12,
+     "time_s": 0.4,
+     "sound": "sounds/f_kalimba_E5.mp3",
+     "duration_s": 1.05,
+     "role": "enter",
+     "moment": "First shapes appear"
+    },
+    {
+     "frame": 24,
+     "time_s": 0.8,
+     "sound": "sounds/step_bubble_1_C5.mp3",
+     "duration_s": 0.6,
+     "role": "step",
+     "moment": "2026 keeps building 1"
+    },
+    {
+     "frame": 36,
+     "time_s": 1.2,
+     "sound": "sounds/step_bubble_2_D5.mp3",
+     "duration_s": 0.6,
+     "role": "step",
+     "moment": "2026 keeps building 2"
+    },
+    {
+     "frame": 48,
+     "time_s": 1.6,
+     "sound": "sounds/step_bubble_3_E5.mp3",
+     "duration_s": 0.6,
+     "role": "step",
+     "moment": "2026 keeps building 3"
+    },
+    {
+     "frame": 62,
+     "time_s": 2.067,
+     "sound": "sounds/step_bubble_4_G5.mp3",
+     "duration_s": 0.6,
+     "role": "step",
+     "moment": "2026 keeps building 4"
+    }
+   ]
+  }
+ }
+}

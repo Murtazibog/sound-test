@@ -1,0 +1,215 @@
+{
+ "sections": [
+  [
+   "Welcome",
+   [
+    "WELCOME-fresh (1).json"
+   ]
+  ],
+  [
+   "Welcome 2",
+   [
+    "WELCOME_2.json"
+   ]
+  ],
+  [
+   "Total spendings",
+   [
+    "TOTAL_SPENDINGS-current.json",
+    "TOTAL_SPENDINGS-dedicated-mattes-test.json"
+   ]
+  ],
+  [
+   "Spendings by season",
+   [
+    "TOTAL_SPENDINGS_WITH_SEASONS.json"
+   ]
+  ],
+  [
+   "Top categories",
+   [
+    "TOP_CATEGORIES_1-verified.json",
+    "TOP_CATEGORIES_2-verified.json",
+    "TOP_CATEGORIES_3-verified.json"
+   ]
+  ],
+  [
+   "Plus day",
+   [
+    "PLUS_DAY_INTRO.json"
+   ]
+  ],
+  [
+   "Plus day merchants",
+   [
+    "PLUS_DAY_WITH_MERCHANTS_1-no-white-circles - Copy.json",
+    "PLUS_DAY_WITH_MERCHANTS_2-no-white-circles.json",
+    "PLUS_DAY_WITH_MERCHANTS_3-no-white-circles.json"
+   ]
+  ],
+  [
+   "Outgoing transfers",
+   [
+    "OUT_TRANSFERS_RECEIVER_PERSONS_1_v2.json",
+    "OUT_TRANSFERS_RECEIVER_PERSONS_2_v2.json",
+    "OUT_TRANSFERS_RECEIVER_PERSONS_3_v2.json",
+    "OUT_TRANSFERS_RECEIVER_PERSONS_1.json",
+    "OUT_TRANSFERS_RECEIVER_PERSONS_2.json",
+    "OUT_TRANSFERS_RECEIVER_PERSONS_3.json"
+   ]
+  ],
+  [
+   "Total income",
+   [
+    "TOTAL_INCOME-dedicated-mattes-test.json"
+   ]
+  ],
+  [
+   "Seasonal income",
+   [
+    "SEASONAL_INCOME.json"
+   ]
+  ],
+  [
+   "Deposits income",
+   [
+    "DEPOSITS_INCOME.json"
+   ]
+  ],
+  [
+   "Incoming transfers",
+   [
+    "IN_TRANSFERS_SENDER_PERSONS1.json",
+    "IN_TRANSFERS_SENDER_PERSONS2.json",
+    "IN_TRANSFERS_SENDER_PERSONS3.json"
+   ]
+  ],
+  [
+   "Staff",
+   [
+    "STAFF_MONTHS.json",
+    "STAFF_YEARS.json"
+   ]
+  ],
+  [
+   "Saving intro",
+   [
+    "SAVING_INTRO-updated.json"
+   ]
+  ],
+  [
+   "Saving details",
+   [
+    "SAVING_DETAILS.json"
+   ]
+  ],
+  [
+   "Piggy bank",
+   [
+    "PIGGY_BANK.json"
+   ]
+  ],
+  [
+   "Investment intro",
+   [
+    "INVESTMENT_INTRO-updated.json"
+   ]
+  ],
+  [
+   "Investments",
+   [
+    "INVESTMENT_ALL.json",
+    "INVESTMENT_STOCK.json",
+    "INVESTMENT_CRYPTO.json"
+   ]
+  ],
+  [
+   "Loyalty intro",
+   [
+    "LOYALTY_INTRO-dedicated-mattes-test.json"
+   ]
+  ],
+  [
+   "Loyalty",
+   [
+    "LOYALTY_ALL.json",
+    "LOYALTY_PLUS.json",
+    "LOYALTY_MR.json"
+   ]
+  ],
+  [
+   "Travel intro",
+   [
+    "TRAVEL_INTRO-updated.json"
+   ]
+  ],
+  [
+   "Travel general",
+   [
+    "TRAVEL_COUNTRIES_GENERAL.json"
+   ]
+  ],
+  [
+   "Travel countries",
+   [
+    "TRAVEL_COUNTRIES_1.json",
+    "TRAVEL_COUNTRIES_2.json",
+    "TRAVEL_COUNTRIES_3.json",
+    "TRAVEL_COUNTRIES_4.json",
+    "TRAVEL_COUNTRIES_5.json",
+    "TRAVEL_COUNTRIES_16.json"
+   ]
+  ],
+  [
+   "Child intro",
+   [
+    "CHILD_INTRO.json"
+   ]
+  ],
+  [
+   "Child deposit",
+   [
+    "CHILD_DEPOSIT final.json"
+   ]
+  ],
+  [
+   "Child education",
+   [
+    "CHILD_EDUCATION.json"
+   ]
+  ],
+  [
+   "Transfers to child",
+   [
+    "TRANSFERS_TO_CHILD.json",
+    "TRANSFERS_TO_CHILDREN.json"
+   ]
+  ],
+  [
+   "Transfers to children detailed",
+   [
+    "TRANSFERS_TO_CHILDREN_DETAILED_2.json",
+    "TRANSFERS_TO_CHILDREN_DETAILED_3.json",
+    "TRANSFERS_TO_CHILDREN_DETAILED_4.json"
+   ]
+  ],
+  [
+   "Summary 1",
+   [
+    "1.json"
+   ]
+  ],
+  [
+   "Summary 2",
+   [
+    "2.json"
+   ]
+  ],
+  [
+   "End",
+   [
+    "END-updated-zero.json"
+   ]
+  ]
+ ]
+}
