@@ -4,6 +4,9 @@ Sound effects for the 56 wrap-up Lottie animations, in six flows to compare.
 
 ## Preview
 
+**Online:** https://murtazibog.github.io/sound-test/
+
+
 The preview runs all pages in order, like the real flow, with a switch between the six versions.
 Lottie needs the files served over http, so start a local server in this folder:
 
